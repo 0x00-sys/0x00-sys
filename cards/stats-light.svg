@@ -40,7 +40,7 @@ text { font-family: "JBM", ui-monospace, SFMono-Regular, Menlo, monospace; }
 <text x="406" y="248" font-size="13" text-anchor="end"><tspan class="v" fill="#1f2328">6,990</tspan></text>
 <text x="40" y="270" font-size="13" fill="#1f2328">PRs shipped</text>
 <line x1="131.8" y1="267" x2="361" y2="267" stroke="#d1d9e0" stroke-dasharray="1 4" stroke-linecap="round"/>
-<text x="406" y="270" font-size="13" text-anchor="end"><tspan class="v" fill="#1f2328">2,902</tspan></text>
+<text x="406" y="270" font-size="13" text-anchor="end"><tspan class="v" fill="#1f2328">2,905</tspan></text>
 <text x="40" y="292" font-size="13" fill="#1f2328">lines shipped</text>
 <line x1="147.39999999999998" y1="289" x2="361" y2="289" stroke="#d1d9e0" stroke-dasharray="1 4" stroke-linecap="round"/>
 <text x="406" y="292" font-size="13" text-anchor="end"><tspan class="v" fill="#1f2328">+5.0M</tspan></text>
@@ -53,10 +53,10 @@ text { font-family: "JBM", ui-monospace, SFMono-Regular, Menlo, monospace; }
 <text x="820" y="138" font-size="13" text-anchor="end"><tspan class="v" fill="#1f2328">59</tspan></text>
 <text x="454" y="160" font-size="13" fill="#1f2328">PRs opened</text>
 <line x1="538" y1="157" x2="775" y2="157" stroke="#d1d9e0" stroke-dasharray="1 4" stroke-linecap="round"/>
-<text x="820" y="160" font-size="13" text-anchor="end"><tspan class="v" fill="#1f2328">3,008</tspan></text>
+<text x="820" y="160" font-size="13" text-anchor="end"><tspan class="v" fill="#1f2328">3,012</tspan></text>
 <text x="454" y="182" font-size="13" fill="#1f2328">PRs merged</text>
 <line x1="538" y1="179" x2="743.8" y2="179" stroke="#d1d9e0" stroke-dasharray="1 4" stroke-linecap="round"/>
-<text x="820" y="182" font-size="13" text-anchor="end"><tspan class="v" fill="#1f2328">2,903</tspan><tspan fill="#1a7f37"> 97%</tspan></text>
+<text x="820" y="182" font-size="13" text-anchor="end"><tspan class="v" fill="#1f2328">2,906</tspan><tspan fill="#1a7f37"> 96%</tspan></text>
 <text x="454" y="204" font-size="13" fill="#1f2328">contributed to, past year</text>
 <line x1="655" y1="201" x2="751.6" y2="201" stroke="#d1d9e0" stroke-dasharray="1 4" stroke-linecap="round"/>
 <text x="820" y="204" font-size="13" text-anchor="end"><tspan class="v" fill="#1f2328">18 repos</tspan></text>
@@ -65,13 +65,13 @@ text { font-family: "JBM", ui-monospace, SFMono-Regular, Menlo, monospace; }
 <text x="820" y="226" font-size="13" text-anchor="end"><tspan class="v" fill="#1f2328">175 days</tspan></text>
 <text x="454" y="248" font-size="13" fill="#1f2328">contributions, all time</text>
 <line x1="639.4" y1="245" x2="767.2" y2="245" stroke="#d1d9e0" stroke-dasharray="1 4" stroke-linecap="round"/>
-<text x="820" y="248" font-size="13" text-anchor="end"><tspan class="v" fill="#1f2328">13,389</tspan></text>
+<text x="820" y="248" font-size="13" text-anchor="end"><tspan class="v" fill="#1f2328">13,420</tspan></text>
 <text x="454" y="270" font-size="13" fill="#1f2328">on github since</text>
 <line x1="577" y1="267" x2="782.8" y2="267" stroke="#d1d9e0" stroke-dasharray="1 4" stroke-linecap="round"/>
 <text x="820" y="270" font-size="13" text-anchor="end"><tspan class="v" fill="#1f2328">2020</tspan></text>
 <text x="454" y="292" font-size="13" fill="#1f2328">repositories</text>
 <line x1="553.6" y1="289" x2="798.4" y2="289" stroke="#d1d9e0" stroke-dasharray="1 4" stroke-linecap="round"/>
-<text x="820" y="292" font-size="13" text-anchor="end"><tspan class="v" fill="#1f2328">80</tspan></text>
+<text x="820" y="292" font-size="13" text-anchor="end"><tspan class="v" fill="#1f2328">81</tspan></text>
 <rect x="24" y="332" width="398" height="154" rx="6" fill="none" stroke="#d1d9e0"/>
 <rect x="36" y="324" width="59.2" height="16" fill="#ffffff"/>
 <text x="44" y="336" class="b" font-size="12" fill="#2f6fb0" letter-spacing="0.06em">MODELS</text>
@@ -124,22 +124,22 @@ text { font-family: "JBM", ui-monospace, SFMono-Regular, Menlo, monospace; }
 <circle cx="458" cy="354" r="4" fill="#3178c6"/>
 <text x="470" y="358" font-size="13" fill="#1f2328">TypeScript</text>
 <rect x="604" y="349" width="152" height="6" rx="3" fill="#eaeef2"/>
-<rect x="604" y="349" width="90.70633984380305" height="6" rx="3" fill="#3178c6"/>
-<text x="820" y="358" font-size="13" fill="#59636e" text-anchor="end">59.7%</text>
+<rect x="604" y="349" width="90.42230316006933" height="6" rx="3" fill="#3178c6"/>
+<text x="820" y="358" font-size="13" fill="#59636e" text-anchor="end">59.5%</text>
 <circle cx="458" cy="376" r="4" fill="#00ADD8"/>
 <text x="470" y="380" font-size="13" fill="#1f2328">Go</text>
 <rect x="604" y="371" width="152" height="6" rx="3" fill="#eaeef2"/>
-<rect x="604" y="371" width="46.744958897632344" height="6" rx="3" fill="#00ADD8"/>
-<text x="820" y="380" font-size="13" fill="#59636e" text-anchor="end">30.8%</text>
+<rect x="604" y="371" width="46.581879894543235" height="6" rx="3" fill="#00ADD8"/>
+<text x="820" y="380" font-size="13" fill="#59636e" text-anchor="end">30.6%</text>
 <circle cx="458" cy="398" r="4" fill="#f34b7d"/>
 <text x="470" y="402" font-size="13" fill="#1f2328">C++</text>
 <rect x="604" y="393" width="152" height="6" rx="3" fill="#eaeef2"/>
-<rect x="604" y="393" width="3.7828960845813198" height="6" rx="3" fill="#f34b7d"/>
+<rect x="604" y="393" width="3.769161229417519" height="6" rx="3" fill="#f34b7d"/>
 <text x="820" y="402" font-size="13" fill="#59636e" text-anchor="end">2.5%</text>
 <circle cx="458" cy="420" r="4" fill="#f1e05a"/>
 <text x="470" y="424" font-size="13" fill="#1f2328">JavaScript</text>
 <rect x="604" y="415" width="152" height="6" rx="3" fill="#eaeef2"/>
-<rect x="604" y="415" width="3.188575494214739" height="6" rx="3" fill="#f1e05a"/>
+<rect x="604" y="415" width="3.202038196709079" height="6" rx="3" fill="#f1e05a"/>
 <text x="820" y="424" font-size="13" fill="#59636e" text-anchor="end">2.1%</text>
 <circle cx="458" cy="442" r="4" fill="#e34c26"/>
 <text x="470" y="446" font-size="13" fill="#1f2328">HTML</text>
@@ -150,11 +150,11 @@ text { font-family: "JBM", ui-monospace, SFMono-Regular, Menlo, monospace; }
 <text x="470" y="468" font-size="13" fill="#1f2328">Python</text>
 <rect x="604" y="459" width="152" height="6" rx="3" fill="#eaeef2"/>
 <rect x="604" y="459" width="3" height="6" rx="3" fill="#3572A5"/>
-<text x="820" y="468" font-size="13" fill="#59636e" text-anchor="end">0.9%</text>
+<text x="820" y="468" font-size="13" fill="#59636e" text-anchor="end">1.0%</text>
 <rect x="24" y="508" width="812" height="144" rx="6" fill="none" stroke="#d1d9e0"/>
 <rect x="36" y="500" width="73.6" height="16" fill="#ffffff"/>
 <text x="44" y="512" class="b" font-size="12" fill="#2f6fb0" letter-spacing="0.06em">ACTIVITY</text>
-<rect x="548.8" y="500" width="275.2" height="16" fill="#ffffff"/><text x="816" y="512" font-size="12" fill="#59636e" text-anchor="end">7,008 contributions in the past year</text>
+<rect x="548.8" y="500" width="275.2" height="16" fill="#ffffff"/><text x="816" y="512" font-size="12" fill="#59636e" text-anchor="end">7,039 contributions in the past year</text>
 <rect x="76" y="544" width="11" height="11" rx="2" fill="#2f6fb0" opacity="0.28"/>
 <rect x="76" y="558" width="11" height="11" rx="2" fill="#2f6fb0" opacity="0.28"/>
 <rect x="76" y="572" width="11" height="11" rx="2" fill="#2f6fb0" opacity="0.28"/>
@@ -537,6 +537,7 @@ text { font-family: "JBM", ui-monospace, SFMono-Regular, Menlo, monospace; }
 <rect x="804" y="586" width="11" height="11" rx="2" fill="#2f6fb0" opacity="1"/>
 <rect x="804" y="600" width="11" height="11" rx="2" fill="#2f6fb0" opacity="1"/>
 <rect x="804" y="614" width="11" height="11" rx="2" fill="#2f6fb0" opacity="1"/>
+<rect x="804" y="628" width="11" height="11" rx="2" fill="#2f6fb0" opacity="0.75"/>
 <text x="40" y="567" font-size="11" fill="#59636e">Mon</text>
 <text x="40" y="595" font-size="11" fill="#59636e">Wed</text>
 <text x="40" y="623" font-size="11" fill="#59636e">Fri</text>
