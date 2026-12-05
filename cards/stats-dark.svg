@@ -65,7 +65,7 @@ text { font-family: "JBM", ui-monospace, SFMono-Regular, Menlo, monospace; }
 <text x="820" y="226" font-size="13" text-anchor="end"><tspan class="v" fill="#e6edf3">175 days</tspan></text>
 <text x="454" y="248" font-size="13" fill="#e6edf3">contributions, all time</text>
 <line x1="639.4" y1="245" x2="767.2" y2="245" stroke="#30363d" stroke-dasharray="1 4" stroke-linecap="round"/>
-<text x="820" y="248" font-size="13" text-anchor="end"><tspan class="v" fill="#e6edf3">13,420</tspan></text>
+<text x="820" y="248" font-size="13" text-anchor="end"><tspan class="v" fill="#e6edf3">13,431</tspan></text>
 <text x="454" y="270" font-size="13" fill="#e6edf3">on github since</text>
 <line x1="577" y1="267" x2="782.8" y2="267" stroke="#30363d" stroke-dasharray="1 4" stroke-linecap="round"/>
 <text x="820" y="270" font-size="13" text-anchor="end"><tspan class="v" fill="#e6edf3">2020</tspan></text>
@@ -154,7 +154,7 @@ text { font-family: "JBM", ui-monospace, SFMono-Regular, Menlo, monospace; }
 <rect x="24" y="508" width="812" height="144" rx="6" fill="none" stroke="#30363d"/>
 <rect x="36" y="500" width="73.6" height="16" fill="#0d1117"/>
 <text x="44" y="512" class="b" font-size="12" fill="#4F8CC9" letter-spacing="0.06em">ACTIVITY</text>
-<rect x="548.8" y="500" width="275.2" height="16" fill="#0d1117"/><text x="816" y="512" font-size="12" fill="#8b949e" text-anchor="end">7,039 contributions in the past year</text>
+<rect x="548.8" y="500" width="275.2" height="16" fill="#0d1117"/><text x="816" y="512" font-size="12" fill="#8b949e" text-anchor="end">7,050 contributions in the past year</text>
 <rect x="76" y="544" width="11" height="11" rx="2" fill="#4F8CC9" opacity="0.28"/>
 <rect x="76" y="558" width="11" height="11" rx="2" fill="#4F8CC9" opacity="0.28"/>
 <rect x="76" y="572" width="11" height="11" rx="2" fill="#4F8CC9" opacity="0.28"/>
@@ -261,7 +261,7 @@ text { font-family: "JBM", ui-monospace, SFMono-Regular, Menlo, monospace; }
 <rect x="272" y="558" width="11" height="11" rx="2" fill="#4F8CC9" opacity="0.5"/>
 <rect x="272" y="572" width="11" height="11" rx="2" fill="#4F8CC9" opacity="0.5"/>
 <rect x="272" y="586" width="11" height="11" rx="2" fill="#4F8CC9" opacity="0.5"/>
-<rect x="272" y="600" width="11" height="11" rx="2" fill="#4F8CC9" opacity="1"/>
+<rect x="272" y="600" width="11" height="11" rx="2" fill="#4F8CC9" opacity="0.75"/>
 <rect x="272" y="614" width="11" height="11" rx="2" fill="#4F8CC9" opacity="0.28"/>
 <rect x="272" y="628" width="11" height="11" rx="2" fill="#4F8CC9" opacity="0.75"/>
 <rect x="286" y="544" width="11" height="11" rx="2" fill="#4F8CC9" opacity="0.5"/>
@@ -349,10 +349,10 @@ text { font-family: "JBM", ui-monospace, SFMono-Regular, Menlo, monospace; }
 <rect x="440" y="586" width="11" height="11" rx="2" fill="#4F8CC9" opacity="0.28"/>
 <rect x="440" y="600" width="11" height="11" rx="2" fill="#4F8CC9" opacity="0.28"/>
 <rect x="440" y="614" width="11" height="11" rx="2" fill="#4F8CC9" opacity="0.28"/>
-<rect x="440" y="628" width="11" height="11" rx="2" fill="#4F8CC9" opacity="1"/>
+<rect x="440" y="628" width="11" height="11" rx="2" fill="#4F8CC9" opacity="0.75"/>
 <text x="454" y="534" font-size="11" fill="#8b949e">Jun</text>
 <rect x="454" y="544" width="11" height="11" rx="2" fill="#4F8CC9" opacity="0.75"/>
-<rect x="454" y="558" width="11" height="11" rx="2" fill="#4F8CC9" opacity="1"/>
+<rect x="454" y="558" width="11" height="11" rx="2" fill="#4F8CC9" opacity="0.75"/>
 <rect x="454" y="572" width="11" height="11" rx="2" fill="#4F8CC9" opacity="1"/>
 <rect x="454" y="586" width="11" height="11" rx="2" fill="#4F8CC9" opacity="0.5"/>
 <rect x="454" y="600" width="11" height="11" rx="2" fill="#4F8CC9" opacity="0.5"/>
@@ -441,7 +441,7 @@ text { font-family: "JBM", ui-monospace, SFMono-Regular, Menlo, monospace; }
 <rect x="622" y="558" width="11" height="11" rx="2" fill="#4F8CC9" opacity="0.5"/>
 <rect x="622" y="572" width="11" height="11" rx="2" fill="#4F8CC9" opacity="0.5"/>
 <rect x="622" y="586" width="11" height="11" rx="2" fill="#4F8CC9" opacity="0.28"/>
-<rect x="622" y="600" width="11" height="11" rx="2" fill="#4F8CC9" opacity="1"/>
+<rect x="622" y="600" width="11" height="11" rx="2" fill="#4F8CC9" opacity="0.75"/>
 <rect x="622" y="614" width="11" height="11" rx="2" fill="#4F8CC9" opacity="0.75"/>
 <rect x="622" y="628" width="11" height="11" rx="2" fill="#4F8CC9" opacity="0.75"/>
 <text x="636" y="534" font-size="11" fill="#8b949e">Sep</text>
@@ -510,8 +510,8 @@ text { font-family: "JBM", ui-monospace, SFMono-Regular, Menlo, monospace; }
 <rect x="748" y="600" width="11" height="11" rx="2" fill="#4F8CC9" opacity="0.75"/>
 <rect x="748" y="614" width="11" height="11" rx="2" fill="#4F8CC9" opacity="1"/>
 <rect x="748" y="628" width="11" height="11" rx="2" fill="#4F8CC9" opacity="0.5"/>
-<rect x="762" y="544" width="11" height="11" rx="2" fill="#4F8CC9" opacity="1"/>
-<rect x="762" y="558" width="11" height="11" rx="2" fill="#4F8CC9" opacity="1"/>
+<rect x="762" y="544" width="11" height="11" rx="2" fill="#4F8CC9" opacity="0.75"/>
+<rect x="762" y="558" width="11" height="11" rx="2" fill="#4F8CC9" opacity="0.75"/>
 <rect x="762" y="572" width="11" height="11" rx="2" fill="#4F8CC9" opacity="1"/>
 <rect x="762" y="586" width="11" height="11" rx="2" fill="#4F8CC9" opacity="0.28"/>
 <rect x="762" y="600" width="11" height="11" rx="2" fill="#4F8CC9" opacity="0.5"/>
@@ -537,7 +537,7 @@ text { font-family: "JBM", ui-monospace, SFMono-Regular, Menlo, monospace; }
 <rect x="804" y="586" width="11" height="11" rx="2" fill="#4F8CC9" opacity="1"/>
 <rect x="804" y="600" width="11" height="11" rx="2" fill="#4F8CC9" opacity="1"/>
 <rect x="804" y="614" width="11" height="11" rx="2" fill="#4F8CC9" opacity="1"/>
-<rect x="804" y="628" width="11" height="11" rx="2" fill="#4F8CC9" opacity="0.75"/>
+<rect x="804" y="628" width="11" height="11" rx="2" fill="#4F8CC9" opacity="1"/>
 <text x="40" y="567" font-size="11" fill="#8b949e">Mon</text>
 <text x="40" y="595" font-size="11" fill="#8b949e">Wed</text>
 <text x="40" y="623" font-size="11" fill="#8b949e">Fri</text>
